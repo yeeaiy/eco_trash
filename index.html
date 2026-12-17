@@ -72,6 +72,49 @@ main{padding-top:26px}.hero{min-height:190px;padding:34px 38px;border-radius:25p
  .battle-footer .act b{font-size:9px}
  .battle-footer .act small{font-size:7px}
 }
+
+/* EcoMon mobile battle layout */
+@media(max-width:640px){
+ .battle-stage{padding:16px}
+ .battle-head{align-items:flex-start;gap:10px}
+ .battle-head>div{min-width:0}
+ .battle-head h1{font-size:19px}
+ .battle-head p{font-size:10px;line-height:1.45}
+ .battle-head .secondary{flex:none;padding:8px 9px}
+ .arena{align-items:flex-start;gap:8px;flex-wrap:wrap}
+ .turn{margin-left:auto;padding:6px 8px;white-space:nowrap}
+ .battle-board{display:grid;grid-template-rows:auto 48px auto;align-items:center;gap:4px;min-height:0;padding:16px 10px;overflow:hidden}
+ .battle-board:before{display:none}
+ .board-caption{display:none}
+ .combatant{position:relative;inset:auto;width:100%;min-width:0}
+ .opponent-position{grid-row:1;justify-content:flex-end}
+ .player-position{grid-row:3;justify-content:flex-start}
+ .combatant .fighter,.combatant .fighter-empty{width:100%;min-width:0}
+ .combatant .fighter{gap:8px}
+ .combatant .card-wrap{width:80px}
+ .combatant .fighter-info{flex:1 1 auto;max-width:230px;min-width:0}
+ .combatant .fighter-name{font-size:11px;line-height:1.2}
+ .combatant .grade{font-size:6px;letter-spacing:.08em}
+ .combatant .fighter-meta{font-size:7px;line-height:1.35}
+ .combatant .hp-row{font-size:8px}
+ .battle-board .vs{position:relative;grid-row:2;left:auto;top:auto;transform:none;justify-self:center;align-self:center;width:44px;height:44px;font-size:11px}
+ .fighter-empty{min-height:0}
+ .empty-card{width:80px}
+ .empty-hint{font-size:8px}
+ .battle-footer{grid-template-columns:minmax(0,1fr);gap:10px}
+ .battle-footer .actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+ .battle-footer .act{width:100%;min-height:68px;padding:9px 8px}
+ .battle-footer .act b{font-size:9px}
+ .battle-footer .act small{font-size:7px;line-height:1.35}
+ .battle-log .logs{height:72px}
+ .hand-heading>span{max-width:42%;text-align:right;line-height:1.35}
+ .hand-row{gap:8px}
+ .hand-card{flex-basis:218px}
+ .below .party{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+ .unit{padding:5px 3px}
+ .unit b{font-size:7px}
+ .unit small{font-size:6px}
+}
 </style>
 </head>
 <body>
@@ -88,8 +131,8 @@ const cards=[
  {id:"phoenix",name:"빙하불사조",grade:"S",hp:230,atk:130,skill:"빙하 숨결",file:"phoenix.webp"},
  {id:"deer",name:"태양사슴",grade:"S",hp:210,atk:110,skill:"햇살 개화",file:"deer.webp"},
  {id:"whale",name:"성운고래",grade:"S",hp:220,atk:120,skill:"별빛 정화",file:"whale.webp"},
- {id:"wolf",name:"숲결늑대",grade:"A",hp:180,atk:90,skill:"숲의 포효",file:"wolf.jpeg"},
- {id:"fox",name:"산호여우",grade:"A",hp:170,atk:80,skill:"산호 복원",file:"fox.jpeg"},
+ {id:"wolf",name:"숲결늑대",grade:"A",hp:180,atk:90,skill:"숲의 포효",file:"wolf.webp"},
+ {id:"fox",name:"산호여우",grade:"A",hp:170,atk:80,skill:"산호 복원",file:"fox.webp"},
  {id:"ray",name:"바람가오리",grade:"A",hp:160,atk:80,skill:"청정 기류",file:"ray.webp"},
  {id:"otter",name:"물길수달",grade:"B",hp:130,atk:60,skill:"물길 청소",file:"otter.webp"},
  {id:"bee",name:"꽃가루벌",grade:"B",hp:110,atk:50,skill:"꽃가루 바람",file:"bee.webp"},
